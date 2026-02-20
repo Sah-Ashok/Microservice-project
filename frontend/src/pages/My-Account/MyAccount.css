@@ -1,0 +1,29 @@
+.account-details-table {
+  border-collapse: collapse;
+}
+
+.account-row {
+  background-color: #f0f0f0;
+}
+
+.account-label-cell {
+  padding: 15px;
+  width: 30%;
+}
+
+.account-value-cell {
+  padding: 15px;
+}
+
+.account-balance {
+  font-weight: bold;
+  color: green;
+}
+
+.button-container {
+  margin-top: 20px;
+}
+
+.btn-update {
+  margin-right: 10px;
+}

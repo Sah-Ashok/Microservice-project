@@ -1,0 +1,341 @@
+/* Global Styles for ZENO Bank System */
+
+/* Header Styles */
+.header-container {
+  width: 95%;
+  border: 1px solid #000;
+  margin: 0 auto;
+}
+
+.header-title {
+  text-align: center;
+  background-color: #f5f5f5;
+  padding: 15px;
+  margin: 0;
+}
+
+.header-title h1 {
+  margin: 0;
+  color: #0066a1;
+}
+
+.user-info-section {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-email {
+  font-size: 14px;
+  color: #333;
+}
+
+.logout-btn {
+  padding: 8px 20px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c82333;
+}
+
+/* Navigation Styles */
+.navigation-bar {
+  text-align: center;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-link {
+  color: #0066a1;
+  text-decoration: none;
+  padding: 8px 15px;
+  margin: 0 8px;
+  font-size: 15px;
+  transition: color 0.3s;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #1e90ff;
+  text-decoration: underline;
+}
+
+.nav-link.active {
+  color: #1e90ff;
+  font-weight: bold;
+}
+
+/* Footer Styles */
+.footer-container {
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-top: 1px solid #ddd;
+}
+
+.footer-content {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.footer-content b {
+  color: #0066a1;
+}
+
+/* Page heading styles */
+.page-heading {
+  color: #0066a1;
+}
+
+.active-link {
+  color: #0066a1;
+}
+
+/* Form table styles */
+.form-table {
+  border-collapse: collapse;
+  border-color: #0066a1;
+  border-radius: 10px;
+}
+
+/* Input field styles */
+.input-field {
+  width: 98%;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.input-field-large {
+  width: 98%;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Button styles */
+.btn-primary {
+  padding: 12px 40px;
+  font-size: 16px;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1c7ed6;
+}
+
+.btn-success {
+  padding: 12px 40px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-danger {
+  padding: 12px 40px;
+  font-size: 16px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.btn-warning {
+  padding: 12px 40px;
+  font-size: 16px;
+  background-color: #ffc107;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+}
+
+.btn-small {
+  padding: 8px 15px;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.btn-small.primary {
+  background-color: #1e90ff;
+}
+
+.btn-small.success {
+  background-color: #28a745;
+}
+
+.btn-small.danger {
+  background-color: #dc3545;
+}
+
+.btn-small.warning {
+  background-color: #ffc107;
+}
+
+/* Table header styles */
+.table-header {
+  background-color: #0066a1;
+  color: white;
+  padding: 15px;
+}
+
+.table-header-12 {
+  background-color: #0066a1;
+  color: white;
+  padding: 12px;
+}
+
+/* Table row styles */
+.table-row-alt {
+  background-color: #f0f0f0;
+}
+
+/* Status styles */
+.status-success {
+  color: green;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: orange;
+  font-weight: bold;
+}
+
+.status-failed {
+  color: red;
+  font-weight: bold;
+}
+
+/* Transaction type styles */
+.transaction-debit {
+  color: red;
+  font-weight: bold;
+}
+
+.transaction-credit {
+  color: green;
+  font-weight: bold;
+}
+
+/* Text color utilities */
+.text-primary {
+  color: #0066a1;
+}
+
+.text-blue {
+  color: #1e90ff;
+}
+
+.text-green {
+  color: #28a745;
+}
+
+.text-orange {
+  color: #ff9800;
+}
+
+.text-red {
+  color: #dc3545;
+}
+
+.text-grey {
+  color: #666;
+}
+
+/* Margin utilities */
+.margin-0 {
+  margin: 0;
+}
+
+.margin-5 {
+  margin: 5px;
+}
+
+.margin-10 {
+  margin: 10px 0;
+}
+
+.margin-15 {
+  margin: 15px 0;
+}
+
+/* Padding utilities */
+.padding-10 {
+  padding: 10px;
+}
+
+.padding-12 {
+  padding: 12px;
+}
+
+.padding-15 {
+  padding: 15px;
+}
+
+.padding-20 {
+  padding: 20px;
+}
+
+/* Text alignment */
+.text-right {
+  text-align: right;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Notification Bell Styles */
+.notification-bell {
+  text-decoration: none;
+  color: black;
+  margin-left: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.notification-bell-icon {
+  font-size: 28px;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 0;
+  right: -5px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 2px solid white;
+  font-weight: bold;
+}

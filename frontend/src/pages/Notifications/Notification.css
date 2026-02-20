@@ -1,0 +1,128 @@
+.notification-table {
+  border-collapse: collapse;
+  border: 2px solid #0066a1;
+  background-color: #fff;
+  width: 100%;
+}
+
+.notification-table .table-header {
+  background-color: #0066a1;
+  color: white;
+}
+
+.notification-table .table-header th {
+  padding: 15px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1rem;
+  border: none;
+}
+
+.notification-row {
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.notification-row:hover {
+  background-color: #f5f5f5;
+}
+
+.notification-row.read {
+  background-color: #fafafa;
+  opacity: 0.8;
+}
+
+.notification-row.unread {
+  background-color: #ffffff;
+}
+
+.icon-cell {
+  text-align: center;
+  padding: 12px;
+  width: 80px;
+}
+
+.notification-icon {
+  font-size: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.notification-icon.credit {
+  color: #4caf50;
+  background-color: #e8f5e9;
+}
+
+.notification-icon.alert {
+  color: #ff9800;
+  background-color: #fff3e0;
+}
+
+.notification-icon.success {
+  color: #2196f3;
+  background-color: #e3f2fd;
+}
+
+.message-cell {
+  padding: 12px 15px;
+  text-align: left;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.timestamp-cell {
+  padding: 12px;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.actions-cell {
+  padding: 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.action-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  margin: 0 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.action-btn svg {
+  font-size: 13px;
+}
+
+.action-btn.mark-read {
+  background-color: #4caf50;
+  color: white;
+}
+
+.action-btn.mark-read:hover {
+  background-color: #45a049;
+}
+
+.action-btn.delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.action-btn.delete:hover {
+  background-color: #da190b;
+}
+
+.action-btn:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,79 @@
+.card-table-blue {
+  border-color: #1e90ff;
+  border-radius: 10px;
+  background-color: #e3f2fd;
+}
+
+.card-table-green {
+  border-color: #28a745;
+  border-radius: 10px;
+  background-color: #e8f5e9;
+}
+
+.card-table-yellow {
+  border-color: #ffc107;
+  border-radius: 10px;
+  background-color: #fff9e6;
+}
+
+.card-heading-blue {
+  color: #1e90ff;
+  margin: 0;
+}
+
+.card-heading-green {
+  color: #28a745;
+  margin: 0;
+}
+
+.card-heading-orange {
+  color: #ff9800;
+  margin: 0;
+}
+
+.card-description {
+  color: #666;
+  margin: 15px 0;
+}
+
+/* Override global button styles for smaller home page cards */
+.btn-primary,
+.btn-success,
+.btn-warning {
+  padding: 10px 25px;
+  font-size: 14px;
+}
+
+.features-section {
+  padding: 30px;
+}
+
+.features-heading {
+  color: #0066a1;
+}
+
+.feature-icon-blue {
+  color: #1e90ff;
+  margin: 5px 0;
+}
+
+.feature-icon-green {
+  color: #28a745;
+  margin: 5px 0;
+}
+
+.feature-icon-yellow {
+  color: #ffc107;
+  margin: 5px 0;
+}
+
+.feature-icon-red {
+  color: #dc3545;
+  margin: 5px 0;
+}
+
+.feature-text {
+  color: #666;
+  margin: 5px 0;
+  font-size: 14px;
+}

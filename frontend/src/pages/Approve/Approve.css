@@ -1,0 +1,73 @@
+.approvals-table {
+  border-collapse: collapse;
+  border-color: #0066a1;
+  border-radius: 10px;
+}
+
+.approvals-table thead th {
+  padding: 15px;
+}
+
+.approval-cell {
+  padding: 12px;
+}
+
+.approval-actions-cell {
+  padding: 12px;
+  text-align: center;
+}
+
+.btn-approve {
+  padding: 8px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.btn-approve:hover {
+  background-color: #218838;
+}
+
+.btn-reject {
+  padding: 8px 15px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.btn-reject:hover {
+  background-color: #c82333;
+}
+
+.btn-view {
+  padding: 8px 15px;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.btn-view:hover {
+  background-color: #1c7ed6;
+}
+
+.approval-summary {
+  color: #666;
+  margin: 20px 0;
+}
+
+.approval-actions-bottom {
+  margin-top: 20px;
+}
+
+.btn-approve-all {
+  margin-right: 10px;
+}

@@ -1,0 +1,41 @@
+.accounts-table {
+  border-collapse: collapse;
+  border-color: #0066a1;
+  border-radius: 10px;
+}
+
+.accounts-table thead th {
+  padding: 15px;
+}
+
+.account-cell {
+  padding: 12px;
+}
+
+.balance-cell {
+  padding: 12px;
+  text-align: right;
+}
+
+.actions-cell {
+  padding: 12px;
+  text-align: center;
+}
+
+.status-inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.account-summary {
+  color: #666;
+  margin: 20px 0;
+}
+
+.button-group {
+  margin-top: 20px;
+}
+
+.btn-export {
+  margin-right: 10px;
+}
